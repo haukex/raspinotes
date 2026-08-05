@@ -148,6 +148,7 @@ More Information
 
 - <https://gparted.org/livecd.php>
 - <https://wiki.archlinux.org/title/Disk_cloning#Versatile_cloning_solutions>
+- Side note: pulling a raw compressed image: `sudo dd if=/dev/sdX status=progress | gzip -9 >sdX.img.gz`
 
 
 <!-- spell: ignore PARTUUID blkid cmdline dhcpcd dpkg firstboot sfdisk zcat snakeoil fatlabel bootfs
