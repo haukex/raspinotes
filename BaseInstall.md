@@ -296,6 +296,12 @@ Basic Setup
 
      You can also disable the `sudo` password request via `raspi-config` in the "System Options".
 
+   - Adding a normal user:
+     1. `sudo adduser --disabled-password user_name`
+     2. `sudo su - user_name`
+     3. `ssh-keygen -t rsa -b 4096` and pick a strong passphrase
+     4. `cat .ssh/id_rsa.pub` and/or copy the file
+
 9. **Overlay Filesystem** (*optional!*) Protecting the SD card against wear and sudden power-offs
    by making root FS read-only ("overlay filesystem") with a writable data partition.
 
