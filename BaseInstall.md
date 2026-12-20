@@ -115,7 +115,7 @@ Basic Setup
    3. `sudo apt update && sudo apt full-upgrade -y && sudo apt autoremove -y --purge && echo Done`
       (reboot afterward is usually necessary)
 
-   4. `sudo apt install --no-install-recommends aptitude ufw vim git git-lfs screen moreutils minicom socat lsof tshark dnsutils elinks lftp jq zip tofrodos proxychains4 build-essential cpanminus liblocal-lib-perl libio-socket-ssl-perl perl-doc python3-pip python3-venv python3-dev overlayroot`
+   4. `sudo apt install --no-install-recommends aptitude ufw vim git git-lfs screen moreutils minicom socat lsof tshark dnsutils elinks lftp jq zip tofrodos proxychains4 build-essential cpanminus liblocal-lib-perl libio-socket-ssl-perl perl-doc python-is-python3 python3-pip python3-venv python3-dev overlayroot`
       - These are my preferred tools on top of the Lite edition, you may of course modify this list as you like
       - Note: The installation of `tshark` will ask whether non-superusers should be able to capture packets, I usually say yes
       - Note: The following packages were already installed on the Lite edition last time I checked: `zip build-essential python3-venv`
