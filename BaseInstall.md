@@ -258,7 +258,9 @@ Basic Setup
 
    - For RTC, e.g. DS3231 3.3V compatible breakout board: Wire up RTC as appropriate (3.3V, GND, SCL, SDA),
      add `dtoverlay=i2c-rtc,ds3231` to `/boot/firmware/config.txt`, reboot,
-     and `sudo apt install util-linux-extra` for `hwclock` command, to test `sudo hwclock --test`
+     and `sudo apt install util-linux-extra` for `hwclock` command, to test `sudo hwclock --test` - note you may need to set it once with `sudo hwclock --systohc`.
+
+     - To debug, `sudo apt install i2c-tools`, `i2cdetect -l`, `i2cdetect -y 1`, address 0x68 should show `UU` to mean "in use by driver".
 
    - If the Raspberry Pi doesn't have direct internet access after installation:
 

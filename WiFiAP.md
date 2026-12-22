@@ -63,6 +63,13 @@ of Dec 2023) and tested to be working (as of June 2026) on the Trixie-based Rasp
   - In some cases, depending on the router, it may help to add `ipv6.disable=1` to `cmdline.txt`
     if IPv6 isn't needed.
 
+- ⚠️ If you accept the **security risks**, you can reenable password-based login by doing `passwd` and setting a secure password:
+  - `sudo vi /etc/ssh/sshd_config` and set `PasswordAuthentication yes`
+  - `sudo rm -vf /etc/ssh/sshd_config.d/50-cloud-init.conf` (usually a file containing only the line `PasswordAuthentication no`)
+  - `sudo systemctl reload ssh`
+  - to verify do `sudo sshd -T | grep -i PasswordAuthentication`
+  - to test from a remote machine, `ssh -o PreferredAuthentications=password 192.168.42.1`
+
 
 Making the RPi a NAT Access Point for its Ethernet
 --------------------------------------------------

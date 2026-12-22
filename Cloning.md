@@ -120,6 +120,7 @@ Post-Boot Updates on Clone
   - `sudo make-ssl-cert generate-default-snakeoil --force-overwrite`
 
 - Do any other customization steps needed for your system here.
+  - For example, consider setting a new password with `passwd`.
 
 - If you had the overlay filesystem enabled, reenable it now
   (`sudo raspi-config nonint do_overlayfs 0`).
