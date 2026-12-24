@@ -118,7 +118,7 @@ Basic Setup
    4. `sudo apt install --no-install-recommends aptitude ufw vim git git-lfs screen moreutils minicom socat lsof tshark dnsutils elinks lftp jq zip tofrodos proxychains4 build-essential cpanminus liblocal-lib-perl libio-socket-ssl-perl perl-doc python-is-python3 python3-pip python3-venv python3-dev overlayroot`
       - These are my preferred tools on top of the Lite edition, you may of course modify this list as you like
       - Note: The installation of `tshark` will ask whether non-superusers should be able to capture packets, I usually say yes
-      - Note: The following packages were already installed on the Lite edition last time I checked: `zip build-essential python3-venv`
+      - Note: The following packages were already installed on the Lite edition last time I checked: `zip build-essential python-is-python3 python3-venv`
         (but it doesn't hurt to list them above anyway)
       - Note: Installing `overlayroot` now, along with everything else, makes enabling the overlay filesystem later faster; you may omit it here if you wish.
 
@@ -198,7 +198,7 @@ Basic Setup
 
    1. `sudo apt install alpine postfix bsd-mailx`
 
-   2. `echo "root: $USER" | sudo tee -a /etc/aliases && echo "===>" && cat /etc/aliases`
+   2. `echo "root: $USER" | sudo tee -a /etc/aliases && echo "===>" && cat /etc/aliases && sudo newaliases`
 
    3. `sudo vi /etc/postfix/main.cf`
       - correct `myhostname` if necessary
@@ -384,7 +384,7 @@ spell: ignore elinks findtime ftpd hwclock journalctl lftp liblocal mailx maxret
 spell: ignore mydestination myhostname mysync nale nmcli nmtui noatime nodeadkeys nonint nopasswd
 spell: ignore ntpsec overlaycheck overlayed overlayfs overlayroot parenb polkit postip pyinotify sclk
 spell: ignore socat stty svnf timesyncd tofrodos tshark udplisten venv vimrc wireshark wlan zgrep
-spell: ignore raspberrypi cryptsetup libio netplan worktree -->
+spell: ignore raspberrypi cryptsetup libio netplan worktree cdetect systohc newaliases -->
 
 Author, Copyright, and License
 ------------------------------
